@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFO | Isabel Puelma - Perfil y Servicios</title>
+    
+    <meta name="description" content="Diseñadora estratégica especializada en branding, diseño web y packaging. Conoce mi metodología y servicios.">
+    <link rel="icon" href="isa.svg" type="image/svg+xml">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Saltar al contenido</a>
+    
+    <!-- Capas de Interacción Premium -->
+    <div class="page-overlay" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
+
+    <!-- Contenedor para el efecto de imagen que sigue al mouse -->
+    <div id="hover-reveal" class="hover-reveal-img">
+        <img id="hover-reveal-img" src="" alt="Vista previa del servicio">
+    </div>
+
+    <header class="header">
+        <a href="index.html" class="brand-name">
+            <img src="isabelpuelma.svg" alt="Logo Isabel Puelma">
+        </a>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="gallery.html" class="nav-link">Work</a>
+            <a href="about.html" class="nav-link active">Info</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="gallery.html" class="mobile-link">Work</a>
+        <a href="about.html" class="mobile-link">Info</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+    </div>
+
+    <main id="main-content">
+        <!-- 1. HERO DE SECCIÓN -->
+        <section class="bento-grid" style="border-top:none;">
+            <div class="cell col-span-12 reveal-element" style="padding-top: 15vh; padding-bottom: 5vh;">
+            </div>
+        </section>
+
+        <!-- 2. EL ENFOQUE + PERFIL -->
+        <section class="bento-grid">
+            <div class="cell col-span-5 reveal-element" style="padding: 0; min-height: 70vh;">
+                <img src="isa.jpg" alt="Isabel Puelma" style="filter: grayscale(1); object-position: center top;">
+            </div>
+            
+            <div class="cell col-span-7 reveal-element" style="justify-content: center; padding: 10vh var(--spacing-margin);">
+                <h2 class="text-h1" style="margin-bottom: 3rem; max-width: 15ch;">Empoderando marcas con intención.</h2>
+                
+                <p class="text-body" style="margin-bottom: 2rem; max-width: 50ch;">
+                    Como creativa y estratégica, mi misión es transformar la esencia de un negocio en una ventaja competitiva real. Creo en sistemas visuales que no solo son bellos, sino sostenibles y prácticos.
+                </p>
+                
+                <p class="text-body" style="max-width: 50ch; opacity: 0.6;">
+                    Mi enfoque combina la rigurosidad del diseño crítico con la eficiencia del e-commerce moderno, asegurando que cada píxel tenga un propósito comercial y estético.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. METODOLOGÍA -->
+        <section class="bento-grid">
+            <div class="cell col-span-12 reveal-element" style="padding-bottom: 2rem;">
+                <span class="text-mono">El Proceso</span>
+            </div>
+            
+            <div class="cell col-span-3 reveal-element">
+                <span class="text-mono" style="color: var(--color-lime); font-size: 2rem; margin-bottom: 1.5rem; display: block;">01</span>
+                <h3 class="text-h2" style="font-size: 1.2rem; margin-bottom: 1rem;">Inmersión</h3>
+                <p class="text-body" style="font-size: 0.95rem;">Auditoría visual y benchmarking para definir objetivos estratégicos claros.</p>
+            </div>
+
+            <div class="cell col-span-3 reveal-element">
+                <span class="text-mono" style="color: var(--color-lime); font-size: 2rem; margin-bottom: 1.5rem; display: block;">02</span>
+                <h3 class="text-h2" style="font-size: 1.2rem; margin-bottom: 1rem;">Dirección</h3>
+                <p class="text-body" style="font-size: 0.95rem;">Conceptualización del territorio visual y tono de voz de la marca.</p>
+            </div>
+
+            <div class="cell col-span-3 reveal-element">
+                <span class="text-mono" style="color: var(--color-lime); font-size: 2rem; margin-bottom: 1.5rem; display: block;">03</span>
+                <h3 class="text-h2" style="font-size: 1.2rem; margin-bottom: 1rem;">Desarrollo</h3>
+                <p class="text-body" style="font-size: 0.95rem;">Diseño iterativo y construcción del sistema gráfico con feedback constante.</p>
+            </div>
+
+            <div class="cell col-span-3 reveal-element">
+                <span class="text-mono" style="color: var(--color-lime); font-size: 2rem; margin-bottom: 1.5rem; display: block;">04</span>
+                <h3 class="text-h2" style="font-size: 1.2rem; margin-bottom: 1rem;">Sistematización</h3>
+                <p class="text-body" style="font-size: 0.95rem;">Entrega de guías de estilo y activos finales listos para escalar.</p>
+            </div>
+        </section>
+
+        <!-- 4. SERVICIOS ACORDEÓN MEJORADOS -->
+        <section class="bento-grid">
+            <div class="cell col-span-12 reveal-element">
+                <div class="service-list-container">
+                    
+                    <!-- Branding & Estrategia -->
+                    <div class="service-accordion-item" data-img="branding-hover.jpg">
+                        <div class="service-header">
+                            <h3 class="text-h1" style="font-size: clamp(1.5rem, 4vw, 3rem);">Branding & Identidad</h3>
+                            <i class="ph ph-plus service-icon"></i>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-detail-grid">
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem; color: var(--color-lime);">El Impacto</h4>
+                                    <p class="text-body" style="font-size: 1.3rem; line-height: 1.4; margin-bottom: 1rem;">No construyo logotipos, diseño lenguajes visuales que proyectan autoridad.</p>
+                                    <p class="text-body" style="opacity: 0.6;">Ayudo a las marcas a encontrar su territorio único a través de un sistema coherente, escalable y con una narrativa poderosa que conecta con su audiencia ideal.</p>
+                                </div>
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem;">Especialidad</h4>
+                                    <ul class="text-body" style="list-style: none; padding: 0;">
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Estrategia & Territorio de Marca</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Sistemas de Identidad Visual 360°</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Brandbooks & Guías de Implementación</li>
+                                        <li style="padding: 0.5rem 0;">— Dirección de Arte & Estética Editorial</li>
+                                    </ul>
+                                    <div class="tools-inline-container" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2rem;">
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Adobe Suite</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Figma</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Typography Design</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web & E-commerce -->
+                    <div class="service-accordion-item" data-img="web-hover.jpg">
+                        <div class="service-header">
+                            <h3 class="text-h1" style="font-size: clamp(1.5rem, 4vw, 3rem);">Web & Shopify Development</h3>
+                            <i class="ph ph-plus service-icon"></i>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-detail-grid">
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem; color: var(--color-lime);">El Impacto</h4>
+                                    <p class="text-body" style="font-size: 1.3rem; line-height: 1.4; margin-bottom: 1rem;">Tu casa digital diseñada para la conversión y la experiencia premium.</p>
+                                    <p class="text-body" style="opacity: 0.6;">Especializada en crear ecosistemas digitales robustos en Shopify. Mi enfoque une la estética de lujo con un checkout fluido, garantizando que el diseño trabaje para tus ventas.</p>
+                                </div>
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem;">Especialidad</h4>
+                                    <ul class="text-body" style="list-style: none; padding: 0;">
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Shopify Expert (Liquid Customization)</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Diseño UI/UX Orientado a Conversión</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Landing Pages de Alto Impacto</li>
+                                        <li style="padding: 0.5rem 0;">— Estrategia de Retención (Klaviyo)</li>
+                                    </ul>
+                                    <div class="tools-inline-container" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2rem;">
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">HTML/CSS</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Liquid</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Shopify Plus</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Diseño Gráfico & Packaging -->
+                    <div class="service-accordion-item" data-img="graphic-hover.jpg">
+                        <div class="service-header">
+                            <h3 class="text-h1" style="font-size: clamp(1.5rem, 4vw, 3rem);">Graphic & Packaging</h3>
+                            <i class="ph ph-plus service-icon"></i>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-detail-grid">
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem; color: var(--color-lime);">El Impacto</h4>
+                                    <p class="text-body" style="font-size: 1.3rem; line-height: 1.4; margin-bottom: 1rem;">Soluciones tangibles que refuerzan la narrativa de marca.</p>
+                                    <p class="text-body" style="opacity: 0.6;">Desde el diseño estructural de un empaque hasta memorias editoriales de alta complejidad. Diseño piezas que el usuario desea conservar, elevando el valor percibido del producto físico.</p>
+                                </div>
+                                <div class="service-detail-col">
+                                    <h4 class="text-mono" style="margin-bottom: 1.5rem;">Especialidad</h4>
+                                    <ul class="text-body" style="list-style: none; padding: 0;">
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Diseño de Packaging & Dielines</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Diseño Editorial & Maquetación</li>
+                                        <li style="padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);">— Sistemas de Color Coding Logístico</li>
+                                        <li style="padding: 0.5rem 0;">— Material POP & Merchandising Premium</li>
+                                    </ul>
+                                    <div class="tools-inline-container" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2rem;">
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">InDesign</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Pantone System</span>
+                                        <span class="tool-badge text-mono" style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; font-size: 0.6rem;">Print Management</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-container">
+            <div class="footer-main">
+                <p class="text-mono" style="margin-bottom: 2rem; opacity: 0.5;">¿Hablamos?</p>
+                <a href="mailto:mipuelma@uc.cl" class="text-h1 footer-email" style="text-transform: lowercase;">mipuelma@uc.cl</a>
+            </div>
+            <div class="footer-bottom-row" style="margin-top: 8vh; padding-top: 2rem; border-top: 1px solid var(--grid-line-color);">
+                <div class="footer-social-links">
+                    <a href="https://www.instagram.com/isa_puelma/" target="_blank" class="text-mono">Instagram ↗</a>
+                    <a href="https://www.linkedin.com/in/isabel-puelma/" target="_blank" class="text-mono">LinkedIn ↗</a>
+                    <a href="faq.html" class="text-mono">FAQ ↗</a>
+                </div>
+                <div style="text-align: right;">
+                    <p class="text-mono" style="opacity: 0.3;">© 2026 Isabel Puelma Studio.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/lenis@1.1.5/dist/lenis.min.js"></script> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="data.js"></script>
+    <script src="portafolio.js"></script>
+</body>
+</html>
